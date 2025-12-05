@@ -1,0 +1,9 @@
+@mixin tamaños($widht, $heigth) {
+  width: $widht;
+  height: $heigth;
+}
+@mixin flex($justify, $aling) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $aling;
+}

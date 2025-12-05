@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GANANDO</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="javascript/app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="buscar">
+          <input id="usuario" class="pedir" type="text" placeholder="Usuario" />
+          <input id="btn-buscar" class="btn" type="submit" value="Buscar" />
+        </div>
+
+        <div id="contenedor"></div>
+        <div>
+          <button id="mostrarBoton" class="registrar">
+            Registrar nuevo usuario
+          </button>
+        </div>
+
+        <!-- MODAL -->
+        <div id="modalFondo" style="display: none">
+          <div id="modalVentana">
+            <input
+              id="user"
+              type="text"
+              placeholder="Ingrese nombre de usuario"
+            />
+            <input id="pass" type="password" placeholder="Crear contraseña" />
+            <input id="btnReg" type="submit" value="Registrar" />
+            <button id="cerrarModal">x</button>
+          </div>
+          <!-- MODAL -->
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

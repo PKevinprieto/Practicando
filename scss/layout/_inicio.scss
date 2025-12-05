@@ -1,0 +1,86 @@
+body {
+  background-color: $color-primario;
+}
+main {
+  @include tamaños(100%, 100%);
+  section {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    justify-items: center;
+    div {
+      background-color: rgb(182, 182, 141);
+      @include tamaños(40%, 50px);
+      @include flex(space-around, center);
+      input {
+        @include tamaños(25%, 50%);
+      }
+    }
+  }
+}
+.pedir {
+  @include tamaños(200px, 50%);
+  @include flex(center, center);
+}
+.btn {
+  @include tamaños(165px, 100%);
+  background-color: rgb(0, 96, 221);
+  color: white;
+}
+.registro {
+  border: 4px solid red;
+  @include tamaños(100%, 100%);
+}
+#modalFondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  @include flex(center, center);
+}
+
+#modalVentana {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+#contenedor {
+  background-color: burlywood;
+  @include tamaños(40%, 40px);
+  @include flex(space-around, center);
+  p {
+    padding: 5px;
+    font-weight: bold;
+    font-size: 1.6em;
+    color: black;
+  }
+  button {
+    background-color: yellow;
+    border-radius: 20%;
+    @include flex(center, center);
+    box-shadow: 2px 4px 5px black;
+    @include tamaños(25px, 25px);
+    font-size: 15px;
+  }
+  button:hover {
+    box-shadow: 2px 4px 5px white;
+  }
+}
+.registrar {
+  @include tamaños(fit-content, 100%);
+  background-color: rgb(255, 136, 0);
+  color: rgb(0, 0, 0);
+}
+#modalVentana {
+  background-color: rgb(255, 214, 31);
+  border: 2px outset blue;
+  box-shadow: 3px 5px 20px white;
+  input {
+    border: 3px solid rgb(121, 202, 230);
+    @include tamaños(fit-content, 30px);
+  }
+}
