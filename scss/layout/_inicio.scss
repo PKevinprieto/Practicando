@@ -74,6 +74,7 @@ main {
   @include tamaños(fit-content, 100%);
   background-color: rgb(255, 136, 0);
   color: rgb(0, 0, 0);
+  margin-left: 1200px;
 }
 #modalVentana {
   background-color: rgb(255, 214, 31);
@@ -82,5 +83,126 @@ main {
   input {
     border: 3px solid rgb(121, 202, 230);
     @include tamaños(fit-content, 30px);
+  }
+}
+#modalAparece {
+  @include flex(center, center);
+  @include tamaños(24%, 10%);
+  background-color: rgb(255, 214, 31);
+  input {
+    margin: 10px;
+    border: 4px outset black;
+    @include tamaños(fit-content, 30px);
+    font-size: 15px;
+  }
+  button {
+    @include tamaños(fit-content, 30px);
+    border: 4px outset green;
+    background-color: greenyellow;
+    font-weight: bold;
+    font-size: 12px;
+  }
+}
+#apareceModal {
+  @include flex(center, center);
+  @include tamaños(24%, 10%);
+  background-color: rgb(255, 214, 31);
+  input {
+    margin: 10px;
+    border: 4px outset black;
+    @include tamaños(fit-content, 30px);
+    font-size: 15px;
+  }
+  button {
+    @include tamaños(fit-content, 30px);
+    border: 4px outset green;
+    background-color: greenyellow;
+    font-weight: bold;
+    font-size: 12px;
+  }
+}
+#cambioAparece {
+  @include flex(center, center);
+  @include tamaños(34%, 10%);
+  background-color: rgb(255, 214, 31);
+  input {
+    margin: 10px;
+    border: 4px outset black;
+    @include tamaños(fit-content, 30px);
+    font-size: 15px;
+  }
+  button {
+    @include tamaños(fit-content, 30px);
+    border: 4px outset green;
+    background-color: greenyellow;
+    font-weight: bold;
+    font-size: 12px;
+  }
+}
+#modalCarga {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  @include flex(center, center);
+}
+#nuevoMuestrario {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  @include flex(center, center);
+}
+#contenedorCambio {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  @include flex(center, center);
+}
+#modalDescarga {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+  @include flex(center, center);
+}
+#muestrario {
+  @include flex(center, center);
+  @include tamaños(24%, 10%);
+  background-color: rgb(255, 214, 31);
+}
+
+#descarga {
+  background-color: transparent;
+}
+#visto {
+  @include flex(center, center);
+  @include tamaños(fit-content, 40px);
+  background-color: transparent;
+  input {
+    margin: 10px;
+    border: 4px outset black;
+    @include tamaños(fit-content, 30px);
+    font-size: 15px;
+  }
+  button {
+    @include tamaños(fit-content, 30px);
+    border: 4px outset green;
+    background-color: greenyellow;
+    font-weight: bold;
+    font-size: 12px;
   }
 }

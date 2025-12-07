@@ -9,20 +9,22 @@
   </head>
   <body>
     <main>
+      <div>
+        <button id="mostrarBoton" class="registrar">
+          Registrar nuevo usuario
+        </button>
+      </div>
       <section>
         <div class="buscar">
           <input id="usuario" class="pedir" type="text" placeholder="Usuario" />
           <input id="btn-buscar" class="btn" type="submit" value="Buscar" />
         </div>
+        <!-- Usuario y Botones -->
+        <div id="contenedor" style="display: none"></div>
+        <!-- Ver Saldo -->
+        <div id="nuevoMuestrario" style="display: none"></div>
 
-        <div id="contenedor"></div>
-        <div>
-          <button id="mostrarBoton" class="registrar">
-            Registrar nuevo usuario
-          </button>
-        </div>
-
-        <!-- MODAL -->
+        <!-- Registrar Usuario-->
         <div id="modalFondo" style="display: none">
           <div id="modalVentana">
             <input
@@ -33,10 +35,41 @@
             <input id="pass" type="password" placeholder="Crear contraseña" />
             <input id="btnReg" type="submit" value="Registrar" />
             <button id="cerrarModal">x</button>
+            <p id="parra" style="display: none">Usuario registrado con éxito</p>
           </div>
-          <!-- MODAL -->
         </div>
       </section>
+      <!-- Cargar Fichas -->
+      <div id="modalCarga" style="display: none">
+        <div id="modalAparece">
+          <label for="este">Depósito</label>
+          <input id="car" name="este" type="number" placeholder="$0" />
+          <button id="btnCargar">Cargar</button>
+        </div>
+      </div>
+      <!-- Descagar Fichas -->
+      <div id="modalDescarga" style="display: none">
+        <div id="apareceModal">
+          <label for="this">Retíro</label>
+          <input id="des" name="this" type="number" placeholder="$0" />
+          <button id="btnDescargar">Descargar</button>
+        </div>
+      </div>
+      <div id="contenedorCambio" style="display: none">
+        <div id="cambioAparece">
+          <input
+            id="ingreseNueva"
+            type="password"
+            placeholder="Contraseña nueva"
+          />
+          <input
+            id="confirmacion"
+            type="password"
+            placeholder="Confirmar contraseña"
+          />
+          <button id="cambiar">Cambiar</button>
+        </div>
+      </div>
     </main>
   </body>
 </html>
